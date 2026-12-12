@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cky14mh32v5eu"]
+
+[ext_resource type="Script" uid="uid://x28lk7mvejxe" path="res://WarningMessage.cs" id="1_gfuf4"]
+[ext_resource type="Texture2D" uid="uid://dqs5d6re1lmt7" path="res://warning_screen.png" id="1_xvad6"]
+
+[sub_resource type="Animation" id="Animation_ggchb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ofykn"]
+resource_name = "fade_in_out"
+length = 6.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 4.5, 6),
+"transitions": PackedFloat32Array(1, 0.5, 1, 0.21022414),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ng7bg"]
+_data = {
+&"RESET": SubResource("Animation_ggchb"),
+&"fade_in_out": SubResource("Animation_ofykn")
+}
+
+[node name="warning_message" type="Control" unique_id=1350551191]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gfuf4")
+
+[node name="warning_screen" type="Sprite2D" parent="." unique_id=482944012]
+z_index = 1
+scale = Vector2(0.598, 0.6)
+texture = ExtResource("1_xvad6")
+centered = false
+
+[node name="fade_anim" type="AnimationPlayer" parent="warning_screen" unique_id=96657373]
+libraries/ = SubResource("AnimationLibrary_ng7bg")
+
+[node name="black_bg" type="ColorRect" parent="." unique_id=245311770]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 647.0
+color = Color(0, 0, 0, 1)

@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bvj1kq1d1lmvs"]
+
+[ext_resource type="Texture2D" uid="uid://cufoa3kgimftw" path="res://lucas.png" id="1_06t4h"]
+[ext_resource type="AudioStream" uid="uid://c5kryq2psusb6" path="res://khushies message.mp3" id="2_7vrkn"]
+
+[sub_resource type="SystemFont" id="SystemFont_dkp6t"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_w3kou"]
+font = SubResource("SystemFont_dkp6t")
+font_size = 32
+
+[node name="main_menu" type="Control" unique_id=298497135]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="lucas" type="Sprite2D" parent="." unique_id=823413558]
+position = Vector2(594, 279.00003)
+scale = Vector2(1.3090767, 0.5754717)
+texture = ExtResource("1_06t4h")
+
+[node name="test_menu_title" type="Label" parent="." unique_id=31003078]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 542.0
+offset_right = 873.0
+offset_bottom = 607.0
+text = "This is the main menu screen vro"
+label_settings = SubResource("LabelSettings_w3kou")
+horizontal_alignment = 1
+
+[node name="audio_test" type="AudioStreamPlayer2D" parent="." unique_id=1592835118]
+stream = ExtResource("2_7vrkn")
+volume_db = 8.171
+autoplay = true
