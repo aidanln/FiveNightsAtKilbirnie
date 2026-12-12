@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bvj1kq1d1lmvs"]
 
-[ext_resource type="Texture2D" uid="uid://cufoa3kgimftw" path="res://lucas.png" id="1_06t4h"]
-[ext_resource type="AudioStream" uid="uid://c5kryq2psusb6" path="res://khushies message.mp3" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://cufoa3kgimftw" path="res://Assets/lucas.png" id="1_06t4h"]
+[ext_resource type="AudioStream" uid="uid://c5kryq2psusb6" path="res://Assets/khushies message.mp3" id="2_7vrkn"]
 
 [sub_resource type="SystemFont" id="SystemFont_dkp6t"]
 

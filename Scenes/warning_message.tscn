@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cky14mh32v5eu"]
 
-[ext_resource type="Script" uid="uid://x28lk7mvejxe" path="res://WarningMessage.cs" id="1_gfuf4"]
-[ext_resource type="Texture2D" uid="uid://dqs5d6re1lmt7" path="res://warning_screen.png" id="1_xvad6"]
+[ext_resource type="Script" uid="uid://x28lk7mvejxe" path="res://Scripts/WarningMessage.cs" id="1_qo876"]
+[ext_resource type="Texture2D" uid="uid://dqs5d6re1lmt7" path="res://Assets/warning_screen.png" id="2_gwqbe"]
 
 [sub_resource type="Animation" id="Animation_ggchb"]
 length = 0.001
@@ -47,12 +47,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_gfuf4")
+script = ExtResource("1_qo876")
 
 [node name="warning_screen" type="Sprite2D" parent="." unique_id=482944012]
 z_index = 1
 scale = Vector2(0.598, 0.6)
-texture = ExtResource("1_xvad6")
+texture = ExtResource("2_gwqbe")
 centered = false
 
 [node name="fade_anim" type="AnimationPlayer" parent="warning_screen" unique_id=96657373]

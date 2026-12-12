@@ -13,7 +13,7 @@ config_version=5
 config/name="FNAK"
 run/main_scene="uid://cky14mh32v5eu"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://Assets/icon.svg"
 
 [display]
 
@@ -23,6 +23,14 @@ window/stretch/aspect="expand"
 [dotnet]
 
 project/assembly_name="FNAK"
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "pink",
+"res://Scenes/": "green",
+"res://Scripts/": "orange"
+}
 
 [physics]
 

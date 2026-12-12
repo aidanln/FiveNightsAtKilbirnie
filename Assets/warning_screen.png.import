@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cufoa3kgimftw"
-path="res://.godot/imported/lucas.png-b827016599449f95da17a32fb6a5e83e.ctex"
+uid="uid://dqs5d6re1lmt7"
+path="res://.godot/imported/warning_screen.png-218f708c9669fc5c3f767a9b64b19b8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://lucas.png"
-dest_files=["res://.godot/imported/lucas.png-b827016599449f95da17a32fb6a5e83e.ctex"]
+source_file="res://Assets/warning_screen.png"
+dest_files=["res://.godot/imported/warning_screen.png-218f708c9669fc5c3f767a9b64b19b8d.ctex"]
 
 [params]
 

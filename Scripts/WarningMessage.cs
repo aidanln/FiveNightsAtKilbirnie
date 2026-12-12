@@ -25,7 +25,7 @@ public partial class WarningMessage : Control
         if (animName == "fade_in_out")
         {
             // transition to main menu scene
-            GetTree().ChangeSceneToFile("res://main_menu.tscn");
+            GetTree().ChangeSceneToFile("res://Scenes/main_menu.tscn");
         }
     }
 }
